@@ -1,6 +1,6 @@
 # Emerson Luokeer
 
-Print-production professional in Brazil — production supervisor and press operator (laser & large format) — studying Software Engineering (Estácio, 2026–2030) and building software for the print and production world.
+Print-production professional in Brazil — production supervisor and press operator (laser & large format) — and Software Engineer, building software for the print and production world.
 
 ## VivoMap
 
@@ -13,7 +13,7 @@ I created **VivoMap** to keep my own project's decisions under control: every de
 
 - **VivoMap** — my first product, live on Agensi.
 - An online management system (CRM + ERP) for print shops, built from the tools I use every day — private while in development.
-- Studying software engineering and computing, one project at a time.
+- Building and shipping software, one project at a time.
 
 ## Elsewhere
 
